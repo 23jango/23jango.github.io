@@ -1,0 +1,42 @@
+/* home: the "what's on my plate?" wheel.
+   Layout reference: design/pages/home-desktop.png (1280x835 css) and home-mobile.png (402x874). */
+html:has(body.home), body.home { height: 100%; overflow: hidden; overscroll-behavior: none; }
+body.home { min-height: 100svh; position: relative; touch-action: none; }
+
+.hero, .caption { position: absolute; left: 50%; transform: translateX(-50%); width: min(90vw, 24rem); text-align: center; }
+.hero { top: 23.5vh; }
+.name { font-size: 36px; line-height: 40px; }
+.tagline { margin-top: 2px; font-size: 12px; line-height: 12px; }
+
+.caption { top: 44.5vh; width: min(90vw, 26rem); transition: opacity .25s ease; }
+.caption.is-hidden { opacity: 0; }
+.caption-title { font: 700 13px/16px var(--font-body); margin-bottom: 4px; }
+.caption-body { font-size: 12px; line-height: 12px; text-wrap: balance; white-space: pre-line; }
+.caption-body.is-narrow { max-width: 16rem; margin-inline: auto; }
+
+/* wheel: plate radius R = 58.8vw, its top edge sits at 57vh.
+   wheel.svg is 1022 units wide with the plate r = 361.2, so the img is R * 2 * 1022/722.4 wide. */
+.plate { position: absolute; inset: 0; overflow: hidden; pointer-events: none; --R: 58.8vw; --active-angle: 0deg; }
+.wheel {
+  position: absolute;
+  left: 50%; top: calc(57vh + var(--R));
+  width: calc(var(--R) * 2.8296); aspect-ratio: 1;
+  transform: translate(-50%, -50%) rotate(var(--rot, 0deg));
+  transition: transform .8s cubic-bezier(.65, 0, .35, 1);
+  will-change: transform;
+}
+.wheel img { display: block; width: 100%; height: 100%; user-select: none; }
+
+/* mobile: wheel sits off the right edge; the active item stops at 9 o'clock beside the text */
+@media (max-width: 767px) {
+  .plate { --R: 108vw; --active-angle: -90deg; }
+  .wheel { left: 164vw; top: 45.5svh; }
+  .hero, .caption { left: 0; transform: none; width: 69vw; padding-inline: 4vw; }
+  .hero { top: 15.5svh; }
+  .caption { top: 42svh; }
+  .caption-body.is-narrow { max-width: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wheel, .caption { transition: none; }
+}
