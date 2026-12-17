@@ -20,7 +20,7 @@
 
 .nav ul { display: flex; gap: 36px; margin: 0; padding: 0 64px; height: 68px; align-items: center; list-style: none; }
 .nav a { text-decoration: none; font-size: 13px; line-height: 1; padding: 8px 0; }
-.nav a[aria-current="page"] { font-weight: 700; }
+.nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 .nav a:hover, .nav a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
 .nav-toggle { display: none; }
 

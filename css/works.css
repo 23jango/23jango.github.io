@@ -50,12 +50,6 @@
   box-shadow: 0 calc(4 * var(--u)) calc(14 * var(--u)) rgba(49, 19, 5, .16);
   transition: transform .3s ease;
 }
-/* torn corner: a page-coloured triangle (no filter/clip-path on the text layer, which some browsers render without the text) */
-.receipt::before {
-  content: ""; position: absolute; top: 0; left: 0; width: calc(26 * var(--u)); height: calc(33 * var(--u));
-  background: linear-gradient(to bottom right, var(--cream) 49%, transparent 50.5%);
-}
-.receipt--tr::before { left: auto; right: 0; background: linear-gradient(to bottom left, var(--cream) 49%, transparent 50.5%); }
 .receipt .paper {
   display: block; padding: calc(30 * var(--u)) calc(18 * var(--u)) calc(22 * var(--u));
   text-align: center; font-size: calc(12 * var(--u)); line-height: 1.3;

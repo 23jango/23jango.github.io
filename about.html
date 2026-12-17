@@ -1,42 +1,216 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>about · jayden ngo</title>
-  <meta name="description" content="About Jayden Ngo.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700&family=Fraunces:ital,opsz,wght@1,9..144,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/nav.css">
-</head>
-<body>
-  <header class="nav">
-    <nav aria-label="Primary">
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span class="nav-current">about</span>
-        <svg class="nav-chevron" viewBox="0 0 44 26" width="22" height="13" aria-hidden="true"><path d="M3 3l19 19L41 3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="sr-only">menu</span>
-      </button>
-      <ul id="nav-links">
-        <li><a href="index.html">home</a></li>
-        <li><a href="about.html" aria-current="page">about</a></li>
-        <li><a href="uiux.html">ui/ux</a></li>
-        <li><a href="branding.html">branding</a></li>
-        <li><a href="play.html">play</a></li>
-        <li><a href="experience.html">experience</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main class="page-stub">
-    <h1 class="title">about</h1>
-    <p>coming soon</p>
-  </main>
-  <script src="js/nav.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
-  <script src="js/motion.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>about · jayden ngo</title>
+    <meta
+      name="description"
+      content="About Jayden Ngo: a product designer and builder based in NYC with a focus in design, technology, and business."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700&family=Fraunces:ital,opsz,wght@1,9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/case.css" />
+  </head>
+  <body class="case about">
+    <header class="nav">
+      <nav aria-label="Primary">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="nav-current">about</span>
+          <svg
+            class="nav-chevron"
+            viewBox="0 0 44 26"
+            width="22"
+            height="13"
+            aria-hidden="true"
+          >
+            <path
+              d="M3 3l19 19L41 3"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span class="sr-only">menu</span>
+        </button>
+        <ul id="nav-links">
+          <li><a href="index.html">home</a></li>
+          <li><a href="about.html" aria-current="page">about</a></li>
+          <li><a href="uiux.html">ui/ux</a></li>
+          <li><a href="branding.html">branding</a></li>
+          <li><a href="play.html">play</a></li>
+          <li><a href="experience.html">experience</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- fixed left rail (desktop only) -->
+    <aside class="side">
+      <a class="side-home" href="index.html" aria-label="jayden ngo, home">
+        <img
+          class="side-fruit"
+          src="assets/img/side-logo.png"
+          width="178"
+          height="144"
+          alt=""
+        />
+        <img
+          class="wordmark"
+          src="assets/img/jayden-ngo-textured.png"
+          alt="jayden ngo"
+          width="189"
+        />
+        <span class="side-tag">projects on my plate</span>
+      </a>
+
+      <div class="side-facts">
+        <section>
+          <h2>Northeastern University</h2>
+          <p>Design and Computer Science,<br />Minor in Psychology</p>
+        </section>
+        <section>
+          <h2>prev @ TJX</h2>
+          <p>Global Product Development<br />Branding and Licensing Co-Op</p>
+        </section>
+        <section>
+          <h2>Sandbox NU</h2>
+          <p>
+            UI/UX Designer<br />Head of Community<br />Prev. Brand Project Lead
+          </p>
+        </section>
+      </div>
+
+      <div class="side-links">
+        <a
+          href="https://www.linkedin.com/in/jayden-ngo/"
+          target="_blank"
+          rel="noopener"
+          >linked in</a
+        >
+        <a
+          href="https://drive.google.com/file/d/1vI9oPZfOQ_0_UCBsDWYIdFaDZt1xkHta/view?usp=sharing"
+          target="_blank"
+          rel="noopener"
+          >resume</a
+        >
+        <a class="side-mail" href="mailto:jaydenngo618@gmail.com"
+          >jaydenngo618@gmail.com</a
+        >
+      </div>
+    </aside>
+
+    <main class="article">
+      <section class="sec">
+        <h1 class="case-title">
+          <img src="assets/img/about/dear-reader.png" alt="Dear Reader," />
+        </h1>
+        <p class="lede">
+          I’m Jayden! a product designer and builder based in NYC with a focus
+          in design, technology, and business.
+        </p>
+
+        <figure class="media media--hero" data-reveal>
+          <img
+            src="assets/img/about/portrait.jpg"
+            alt="Jayden smiling in a bright atrium"
+          />
+        </figure>
+
+        <p>
+          I love telling stories through my designs that uplifts voices and
+          shapes culture and community. Obsessed with noticing and romanticizing
+          the little things in life, I use design, psychology, and code to build
+          worlds out of my products.
+        </p>
+        <p>
+          When I’m not designing, I love learning R&amp;B on the piano, hosting
+          <strong
+            ><a
+              href="https://www.instagram.com/j_squaredpopup/?hl=en"
+              target="_blank"
+              rel="noopener"
+              >pop-up cafes</a
+            ></strong
+          >, reading about geography, a good trail, traveling just about
+          anywhere, rock climbing, and taking pictures of food for my Beli.
+        </p>
+        <p>
+          No matter what I’m doing or where I am, my ultimate goal is to create
+          works that empower, inspire, and educate.
+        </p>
+
+        <figure class="media" data-reveal>
+          <img
+            src="assets/img/about/moments.jpg"
+            alt="Jayden hiking, baking with a friend, and eating a honeycomb treat"
+            loading="lazy"
+          />
+        </figure>
+
+        <div class="card card--cols" data-reveal>
+          <div>
+            <h3>disciplines of focus</h3>
+            <ul>
+              <li>Interaction Design</li>
+              <li>Branding</li>
+              <li>Identity</li>
+              <li>Development</li>
+              <li>Front-End</li>
+              <li>Marketing</li>
+              <li>Instructional Design</li>
+              <li>Strategy</li>
+            </ul>
+          </div>
+          <div>
+            <h3>areas of interest</h3>
+            <ul>
+              <li>Technology</li>
+              <li>Health and Wellness</li>
+              <li>Media / Entertainment</li>
+              <li>Music</li>
+              <li>Art</li>
+              <li>Travel</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <a
+        href="https://www.linkedin.com/in/jayden-ngo/"
+        target="_blank"
+        rel="noopener"
+        >linked in</a
+      >
+      <a
+        href="https://drive.google.com/file/d/1vI9oPZfOQ_0_UCBsDWYIdFaDZt1xkHta/view?usp=sharing"
+        target="_blank"
+        rel="noopener"
+        >resume</a
+      >
+      <a href="mailto:jaydenngo618@gmail.com">jaydenngo618@gmail.com</a>
+    </footer>
+
+    <script src="js/nav.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="js/motion.js"></script>
+  </body>
 </html>

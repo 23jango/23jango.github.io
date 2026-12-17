@@ -53,13 +53,13 @@ body.case { background: var(--cream); }
 
 /* fact cards (role/timeframe/...) */
 .facts {
-  display: grid; grid-template-columns: 121px 143px 185px 1fr; gap: 0;
-  margin: 28px 0 28px; padding: 28px 16px 28px 48px; border-radius: 16px; background: var(--cream);
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
+  margin: 28px 0 28px; padding: 24px 48px; border-radius: 16px; background: var(--cream);
   box-shadow: 0 8px 28px rgba(49, 19, 5, .13);
 }
 .facts dt { font-size: 10px; line-height: 14px; opacity: .7; }
 .facts dd { margin: 6px 0 0; font-size: 12px; line-height: 16px; }
-.facts--stats { grid-template-columns: 189px 1fr; width: min(100%, 440px); margin-top: 28px; }
+.facts--stats { justify-content: flex-start; gap: 48px; width: min(100%, 440px); margin-top: 28px; }
 
 /* split: text + phone gif */
 .split { display: flex; gap: 48px; align-items: flex-start; margin-top: 24px; }
@@ -129,8 +129,8 @@ body.case { background: var(--cream); }
 /* tablet / mobile */
 @media (max-width: 1239px) {
   .article { width: 76%; padding-top: 44px; }
-  .facts { grid-template-columns: 1fr 1fr; gap: 20px 24px; padding: 24px 32px; text-align: center; }
-  .facts--stats { grid-template-columns: 1fr 1fr; }
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 24px; padding: 24px 32px; text-align: center; }
+  .facts--stats { display: grid; grid-template-columns: 1fr 1fr; }
   .split { flex-direction: column; }
   .split-media { align-self: center; }
 }
@@ -147,3 +147,16 @@ body.case { background: var(--cream); }
 .foot { width: 76%; margin: 0 auto; padding: 0 0 64px; display: flex; flex-wrap: wrap; gap: 8px 28px; font: 700 13px/16px var(--font-body); }
 .foot a { text-decoration: none; }
 @media (min-width: 1240px) { .foot { display: none; } }
+
+/* ---------- about page: same rail + article logic, no progress bar, nav tab on top ---------- */
+.card--cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.about .article a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.about .article { padding-top: 96px; }
+.about .case-title img { width: 100%; }
+.about .case-title { margin-top: 0; }
+@media (min-width: 1240px) {
+  .about .article { margin-left: calc(50% - 235px); padding-top: 100px; }
+  .about .side { padding-top: 80px; }
+  .about .side::after { top: 72px; }
+}
+@media (max-width: 767px) { .card--cols { grid-template-columns: 1fr; } }

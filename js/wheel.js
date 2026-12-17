@@ -5,17 +5,8 @@
   var START = 6; // slot at the top on load: the mangosteen
 
   // slot index = clockwise position in assets/wheel.svg, counting from its top item.
-  // Only some captions come from the design; slots without one show no caption yet.
-  var captions = {
-    1:  { title: "TJX" },
-    2:  { title: "j_squared 01: avocado series" },
-    3:  { title: "ZOR!" },
-    5:  { title: "Sightline", body: "Citizen science mobile app built for NASA data collection" },
-    6:  { title: "what’s this fruit?", narrow: true,
-          body: "welcome to my portfolio!\nthis is a mangosteen, my all time favorite fruit. I think it represents my heritage, and me, quite beautifully - playful, passionate, and sophisticated." },
-    7:  { title: "Chè Vietnamese Cafe", body: "Brand case study\nBrand and Identity, Northeastern University | Final Project" },
-    11: { title: "j_squared" }
-  };
+  // Captions are switched off for now: the wheel is just a fun interaction, no text to wait for.
+  var captions = {};
 
   var wheel = document.querySelector(".wheel");
   var plate = document.querySelector(".plate");
@@ -47,8 +38,12 @@
     if (!animate) { void wheel.offsetWidth; wheel.style.transition = ""; }
   }
 
+  // on phones the wheel sits at 9 o'clock, so the scroll direction is reversed
+  function flip() { return window.matchMedia("(max-width: 767px)").matches ? -1 : 1; }
+
   function go(dir) {
     if (busy) return;
+    dir *= flip();
     busy = true;
     n += dir;
     apply(true);
