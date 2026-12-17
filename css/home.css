@@ -5,8 +5,9 @@ body.home { min-height: 100svh; position: relative; touch-action: none; }
 
 .hero, .caption { position: absolute; left: 50%; transform: translateX(-50%); width: min(90vw, 24rem); text-align: center; }
 .hero { top: 23.5vh; }
-.name { font-size: 36px; line-height: 40px; }
-.tagline { margin-top: 2px; font-size: 12px; line-height: 12px; }
+.name { margin: 0; font-size: 0; line-height: 0; }
+.name .wordmark { width: 190px; margin-inline: auto; }
+.tagline { margin-top: 8px; font-size: 12px; line-height: 12px; }
 
 .caption { top: 44.5vh; width: min(90vw, 26rem); transition: opacity .25s ease; }
 .caption.is-hidden { opacity: 0; }
@@ -33,7 +34,8 @@ body.home { min-height: 100svh; position: relative; touch-action: none; }
   .wheel { left: 164vw; top: 45.5svh; }
   .hero, .caption { left: 0; transform: none; width: 69vw; padding-inline: 4vw; }
   .hero { top: 15.5svh; }
-  .caption { top: 42svh; }
+  /* plate's left edge is at 56vw (164vw - 108vw); keep 8px clear of it */
+  .caption { top: 42svh; width: calc(56vw - 8px); padding-inline: 4vw; }
   .caption-body.is-narrow { max-width: none; }
 }
 

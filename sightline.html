@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>sightline · jayden ngo</title>
+    <meta
+      name="description"
+      content="Sightline: a citizen-science disaster reporting app built for NASA data collection. UI/UX case study by Jayden Ngo."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700&family=Fraunces:ital,opsz,wght@1,9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/case.css" />
+  </head>
+  <body class="case">
+    <!-- fixed left rail (desktop only) -->
+    <aside class="side">
+      <a class="side-home" href="index.html" aria-label="jayden ngo, home">
+        <img
+          class="side-fruit"
+          src="assets/img/side-logo.png"
+          width="178"
+          height="144"
+          alt=""
+        />
+        <img
+          class="wordmark"
+          src="assets/img/jayden-ngo-textured.png"
+          alt="jayden ngo"
+          width="189"
+        />
+        <span class="side-tag">projects on my plate</span>
+      </a>
+
+      <div class="side-facts">
+        <section>
+          <h2>Northeastern University</h2>
+          <p>Design and Computer Science,<br />Minor in Psychology</p>
+        </section>
+        <section>
+          <h2>prev @ TJX</h2>
+          <p>Global Product Development<br />Branding and Licensing Co-Op</p>
+        </section>
+        <section>
+          <h2>Sandbox NU</h2>
+          <p>
+            UI/UX Designer<br />Head of Community<br />Prev. Brand Project Lead
+          </p>
+        </section>
+      </div>
+
+      <div class="side-links">
+        <a
+          href="https://www.linkedin.com/in/jayden-ngo/"
+          target="_blank"
+          rel="noopener"
+          >linked in</a
+        >
+        <a
+          href="https://drive.google.com/file/d/1vI9oPZfOQ_0_UCBsDWYIdFaDZt1xkHta/view?usp=sharing"
+          target="_blank"
+          rel="noopener"
+          >resume</a
+        >
+        <a class="side-mail" href="mailto:jaydenngo618@gmail.com"
+          >jaydenngo618@gmail.com</a
+        >
+      </div>
+    </aside>
+
+    <!-- fixed progress bar (desktop only) -->
+    <nav class="progress" aria-label="Case study progress">
+      <ol>
+        <li data-target="overview">
+          <a href="#overview"
+            ><span class="dot"></span><span class="label">overview</span></a
+          >
+        </li>
+        <li data-target="design-process">
+          <a href="#design-process"
+            ><span class="dot"></span
+            ><span class="label">design process</span></a
+          >
+        </li>
+        <li data-target="impact">
+          <a href="#impact"
+            ><span class="dot"></span><span class="label">impact</span></a
+          >
+        </li>
+      </ol>
+      <span class="progress-fill" aria-hidden="true"></span>
+    </nav>
+
+    <main class="article">
+      <a class="back" href="uiux.html">&larr; Back to projects</a>
+
+      <section id="overview" class="sec">
+        <h1 class="case-title">
+          <img src="assets/img/ux/sightline/title.png" alt="sightline" />
+        </h1>
+        <p class="lede">
+          A citizen-science disaster reporting app that gives everyone access to
+          real-time, on-the-ground disaster information. We believe
+          <strong>community and reliability</strong>
+          create a safer, more trustworthy world.
+        </p>
+
+        <figure class="media media--hero" data-reveal>
+          <img
+            src="assets/img/ux/sightline/overview.jpg"
+            alt="Three sightline app screens: sign up, community feed and map"
+          />
+        </figure>
+
+        <dl class="facts" data-reveal>
+          <div>
+            <dt>role</dt>
+            <dd>UI/UX Designer</dd>
+          </div>
+          <div>
+            <dt>timeframe</dt>
+            <dd>Fall 2026 - Present</dd>
+          </div>
+          <div>
+            <dt>team</dt>
+            <dd>Sandbox NU, Client based</dd>
+          </div>
+          <div>
+            <dt>tools</dt>
+            <dd>Figma, Claude</dd>
+          </div>
+        </dl>
+
+        <p>
+          Working with Northeastern Engineering Professor
+          <strong>Edward Beighley</strong>, we were tasked with building a
+          mobile app from the ground up, whose goal was to collect natural
+          disaster damage data for
+          <strong><a href="https://nasa.gov">NASA</a></strong
+          >.
+        </p>
+        <p>
+          I collaborated with 7 other team member in Sandbox NU's Sightline
+          project team, consisting of 2 other designers, 4 developers, and 1
+          project lead. This is my first project team and building this app from
+          the ground up was a enlightening learning experience.
+        </p>
+      </section>
+
+      <section id="design-process" class="sec">
+        <h2 class="eyebrow">design process</h2>
+        <p>
+          We began by analyzing existing platforms, including
+          <strong>Citizen</strong>, <strong>Waze</strong>, and
+          <strong>Genasys Protect</strong>, to understand how other products
+          communicate real-time safety information and community alerts.
+        </p>
+        <p>
+          Our research revealed an important design opportunity: emergency
+          information needs to be accessible without overwhelming users. We
+          wanted Sightline to feel informative and approachable rather than
+          alarming, prioritizing clarity, simplicity, and ease of navigation.
+        </p>
+        <figure class="media" data-reveal>
+          <img
+            src="assets/img/ux/sightline/competitor.jpg"
+            alt="Competitor analysis board comparing Citizen, Waze and Genasys Protect"
+            loading="lazy"
+          />
+        </figure>
+
+        <h2 class="heading">brand workshop</h2>
+        <p>
+          I hosted and led a branding workshop with the entire Sightline team to
+          establish the app's identity, positioning, and visual direction.
+          Together, we explored how Sightline should communicate its purpose and
+          build trust with its users.
+        </p>
+        <p>
+          I translated our team's direction into a visual identity, designing
+          and illustrating the Sightline logo in Figma and helping establish the
+          product's overall look and feel. This foundation was later carried
+          into our brand guidelines and presented to Sandbox and our client.
+        </p>
+        <figure class="media" data-reveal>
+          <img
+            src="assets/img/ux/sightline/brand-workshop.jpg"
+            alt="Figma brand workshop board with personality sliders and moodboards"
+            loading="lazy"
+          />
+        </figure>
+
+        <h2 class="heading">information architecture</h2>
+        <p>
+          Working alongside our Project Lead and Design Lead, I helped develop
+          Sightline's sitemap and map out the app's overall user experience. We
+          evaluated relationships between features, navigation, and key user
+          journeys to establish a cohesive product structure.
+        </p>
+
+        <h2 class="heading">community feed</h2>
+        <p>
+          <strong>I owned the design of Sightline's community experience</strong
+          >: a feed of user-submitted disaster reports that helps people
+          discover disaster event damage in their surrounding areas.
+        </p>
+        <p>
+          Each report brings together the user's disaster report, location,
+          disaster type, evidence type, severity, description, and community
+          comments. I designed the experience around two key interactions:
+        </p>
+        <ul>
+          <li>
+            Location: Explore reports associated with a specific geographic area
+            through a map view.
+          </li>
+          <li>
+            Disaster Type: Discover reports filtered by a specific disaster
+            category.
+          </li>
+        </ul>
+        <p>
+          Drawing inspiration from familiar community and location-based
+          platforms like Instagram and Life360, I explored ways to make
+          reporting and discovering information feel intuitive. Through multiple
+          iterations and feedback sessions, I refined the experience to balance
+          information density with ease of navigation.
+        </p>
+        <figure class="media" data-reveal>
+          <img
+            src="assets/img/ux/sightline/community-feed-1.png"
+            alt="Three iterations of the community feed, from wireframe to final design"
+            loading="lazy"
+          />
+        </figure>
+
+        <div class="split">
+          <div class="split-text">
+            <p>
+              <strong>One of our biggest design challenges</strong> was
+              determining how users should interact with the location and
+              disaster tags within the community feed.
+            </p>
+            <p>
+              Initially, we explored different navigation patterns for each
+              button, debating whether selecting a location or disaster type
+              should open a map or a filtered feed. Through design discussions,
+              we realized the experience needed clearer distinctions between the
+              two interactions.
+            </p>
+            <p>
+              Our direction evolved further when we received updates about the
+              backend data structure. Since the system stored individual post
+              locations and disaster types rather than specific disaster events,
+              we needed to rethink our original approach.
+            </p>
+            <p>
+              I worked through these iterations with the design team to simplify
+              the interactions:
+            </p>
+            <ul>
+              <li>
+                Selecting a location opens a map view showing reports associated
+                with that geographic area.
+              </li>
+              <li>
+                Selecting a disaster type filters the community feed to show
+                reports associated with that disaster category.
+              </li>
+            </ul>
+            <p>
+              This adjustment made each interaction more predictable and aligned
+              the experience with the data available to us. It was a valuable
+              lesson in designing around technical constraints without
+              compromising the user experience.
+            </p>
+          </div>
+          <figure class="split-media" data-reveal>
+            <img
+              src="assets/img/ux/sightline/community-feed-2.gif"
+              alt="Community feed prototype scrolling through reports"
+              width="262"
+              height="550"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+
+        <h2 class="heading">design to development</h2>
+        <p>
+          Throughout the semester, I collaborated closely with Sightline's
+          designers and developers through at least two weekly meetings: an
+          all-hands meeting and a team-specific standup.
+        </p>
+        <p>
+          During these sessions, we reviewed project tickets, discussed
+          implementation progress, and connected directly with the developers
+          responsible for bringing our designs to life. This ongoing
+          collaboration helped us align design decisions with technical
+          feasibility and resolve questions before handoff.
+        </p>
+        <p>
+          By the end of the semester, my community experience designs were
+          finalized and officially handed off to developers.
+        </p>
+
+        <h2 class="heading">documentation</h2>
+        <p>
+          To establish a consistent visual language, our design team created
+          brand books documenting Sightline's identity and product experience.
+        </p>
+        <p>
+          I contributed the logo, iconography, and community feed pages,
+          alongside multiple iterations of the brand book's cover. I also
+          advised on the product's color direction and translated our visual
+          identity into guidelines that could scale across the application.
+        </p>
+        <p>
+          We presented our work at Sandbox's semesterly showcase, sharing both
+          the product vision and the design decisions behind it.
+        </p>
+        <div
+          class="carousel"
+          tabindex="0"
+          aria-label="Brand book spreads, scroll sideways"
+          data-reveal
+        >
+          <img
+            src="assets/img/ux/sightline/brand-book-1.jpg"
+            alt="Brand book logo spread"
+            loading="lazy"
+          />
+          <img
+            src="assets/img/ux/sightline/brand-book-2.jpg"
+            alt="Brand book typography spread"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <section id="impact" class="sec">
+        <h2 class="eyebrow">impact</h2>
+        <p>
+          Building Sightline from the ground up gave me firsthand experience
+          with the product development lifecycle, from research and brand
+          strategy to UI design and developer handoff.
+        </p>
+        <p>
+          I learned to think beyond individual screens and consider how
+          branding, user needs, feature priorities, and technical constraints
+          come together to shape a product. Working closely with our client and
+          development team challenged my assumptions, strengthened my
+          communication, and taught me to adapt designs without losing sight of
+          the user.
+        </p>
+        <p>
+          Most importantly, working alongside Jasmin Duong, Cindy Lin, Amy Eng,
+          and our developers showed me how much stronger products become through
+          collaboration and early cross-functional input.
+        </p>
+        <p>
+          Sightline is still growing! With core features implemented and the
+          community experience handed off, we're working toward expanded feed
+          functionality and an eventual Apple App Store launch.
+        </p>
+
+        <dl class="facts facts--stats" data-reveal>
+          <div>
+            <dt>by the numbers</dt>
+            <dd>4k+ Instagram views</dd>
+          </div>
+          <div>
+            <dt>by the numbers</dt>
+            <dd>100+ Showcase attendees</dd>
+          </div>
+        </dl>
+
+        <figure class="media media--video" data-reveal>
+          <video
+            controls
+            playsinline
+            preload="none"
+            poster="assets/img/ux/sightline/impact-poster.jpg"
+            aria-label="Sightline semester recap video"
+          >
+            <source
+              src="assets/video/impact-video-condensed.mp4"
+              type="video/mp4"
+            />
+          </video>
+        </figure>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <a
+        href="https://www.linkedin.com/in/jayden-ngo/"
+        target="_blank"
+        rel="noopener"
+        >linked in</a
+      >
+      <a
+        href="https://drive.google.com/file/d/1vI9oPZfOQ_0_UCBsDWYIdFaDZt1xkHta/view?usp=sharing"
+        target="_blank"
+        rel="noopener"
+        >resume</a
+      >
+      <a href="mailto:jaydenngo618@gmail.com">jaydenngo618@gmail.com</a>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="js/motion.js"></script>
+    <script src="js/case.js"></script>
+  </body>
+</html>

@@ -34,3 +34,12 @@ a { color: inherit; }
 
 .page-stub { padding: 160px 24px 48px; text-align: center; }
 .page-stub p { margin-top: 12px; }
+
+/* Lenis smooth scroll (https://github.com/darkroomengineering/lenis) */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+/* textured wordmark (replaces typeset "jayden ngo") */
+.wordmark { display: block; height: auto; }

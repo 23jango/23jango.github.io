@@ -1,0 +1,95 @@
+Designing for the Brands Behind the Racks
+
+As the only co-op in TJX's Global Product Development department this semester — a department of more than 500 designers — I spent six months creating the content, tools, and interfaces that help product developers discover and use licensed brands.
+
+Brand and Licensing Co-Op, Global Product Development · The TJX Companies, Inc. · Framingham, MA · Six-month co-op
+
+"We live in product development, creating product development for the whole company." — how my supervisor describes our role
+
+At a glance
+
+• Role: Brand and Licensing Co-Op — the only co-op in Global Product Development this semester
+• Team: Global Product Development, TJX — a department of 500+ designers
+• Location: Framingham, MA
+• Tools: Figma, After Effects, Premiere Pro, InDesign, Illustrator, Photoshop, Power Apps, Adobe Firefly, Airtable, Copilot
+• Reach: Brand-focused videos viewed by 1,000+ employees; the department's first internal mobile app, featuring 100+ licensed brands
+• People: Manager Janna Rowe · Supervisor Noah M. · Creative teammate Emerson Riseman
+
+Overview
+
+Most people know TJX from the store floor — the racks, the red tags, the thrill of finding a brand you love for less. My six-month co-op took me to the other side of that experience. As a Brand and Licensing Co-Op in Global Product Development, I worked with the teams who decide which brands TJX builds products around, how those brands are positioned, and how licensing information reaches the people who need it.
+
+I was the only co-op in Global Product Development this semester, in a department of over 500 designers. Being the only co-op in that space turned out to be an advantage: instead of owning one narrow project, I got to touch many of them. Over six months I honed my craft in visual branding, helped drive down costs, affected many technologies, and helped the department think of new ways to use AI tools like Adobe Firefly, Airtable, and Copilot.
+
+My supervisor describes our role more succinctly than I ever could, and it's the clearest summary of how I actually impacted a global company this semester:
+
+• Create content to promote our brands internally, and innovate strategically in how we communicate data.
+• The ultimate goal is for Product Development to use more licensed brands — whether through visuals or through interactive experiences and interfaces for engaging with licensed brand content.
+• Help drive down the cost of product development by finding ways to use artwork directly from licenses, so we don't have to buy as much.
+• Act as a liaison between internal design and licensors, supporting the acquisition of print assets — again, with the goal of driving down production costs.
+• Assist the buyers, too, because they interact with us and the brands we surface.
+
+The TL;DR: assisting Product Development by creating, developing, and innovating the technology and media Product Development uses. We live in product development, creating product development for the whole company.
+
+In practice, that meant a design job in the broadest sense. On any given week I might be cutting a leadership-facing "Brand Buzz" reel in After Effects and Premiere Pro, laying out an internal brand book in InDesign to inspire product development, building trend-space content, or designing Figma visuals that make global brand penetration and quarter-close results legible to Product Development and Licensing teams.
+
+Two projects stretched me furthest. The first was a mobile app — the department's first internal mobile app, featuring over 100 licensed brands — built with IT to put SharePoint licensing data into an intuitive Power Apps interface, so brand and licensing information is available on the go instead of buried in files. The second was an AI-assisted brand perception framework, developed with the AVP of Product and senior licensing leadership, that synthesizes external research into a visual tool for evaluating brand value, premium positioning, and consumer perception.
+
+Coming from a Design and Computer Science background at Northeastern, TJX was where those two halves of my education stopped feeling separate. Storytelling, data, and software were all the same problem: helping people make better decisions about brands.
+
+Design Process
+
+Start with the audience, not the artifact
+
+Every piece I made at TJX had a specific reader: senior leaders scanning for what changed this quarter, licensing partners checking brand details on the move, product teams looking for inspiration before a development cycle, buyers deciding what to chase. I learned to ask who would use a thing, in what moment, and what decision it needed to support — then let that shape the format. A reel, a brand book, and a data visual are very different artifacts, but they all fail the same way: by making the audience work too hard.
+
+Prototype with the people who own the data
+
+For the licensing app, the hard part wasn't the interface — it was the information underneath it. Licensing data lived in SharePoint, structured for storage rather than for quick answers. Working with IT, I prototyped how that data could be reorganized into an intuitive mobile experience covering 100+ licensed brands, tested the flows, and iterated toward something a busy associate could open and understand in seconds.
+
+The testing loop is where the design got real. My manager Janna and I ran initial testing with a limited group of users, and their feedback pointed straight at the Brand DNA navigation. Based on what we heard, we updated it: the app now opens the brand-specific DNA PDF when one is available, and otherwise redirects users to the general DNA directory — no dead ends either way. I implemented the navigation change and moved the app to DEV; Janna reviewed it and confirmed the changes looked good, clearing the way for broader testing once the updated app deployed to TEST. Small change, real lesson: the fastest way to improve a tool is to watch the people it's built for actually use it.
+
+Testing also surfaced a problem that wasn't ours to design away. Some contractors using personal phones couldn't access the SharePoint site at all — even opening it directly in their mobile browser rather than through Power Apps. That told us the issue was a mobile SharePoint access or device-policy limitation, not something specific to the app. Learning to distinguish a product problem from a platform constraint — and to say so clearly instead of quietly redesigning around it — is a skill I'll carry everywhere.
+
+Design for cost, not just clarity
+
+A big part of our role sat between internal design and the licensors. Supporting the acquisition of print assets, and finding ways to use artwork directly from licenses instead of buying more, meant every asset decision had a cost attached to it. That reframed how I thought about design work: a beautiful visual that Product Development can't afford to produce, or a brand asset we already have rights to but nobody can find, is a design failure. Making licensed content easy to discover and reuse is design work with a dollar sign on it — in a good way.
+
+Synthesize research into a tool, not a report
+
+The brand perception framework began as external research — a lot of it. The design challenge was synthesis: distilling what we found into a visual framework that could evaluate brand value, premium positioning, and consumer perception consistently, rather than leaving each team to interpret the research on its own. Partnering with the AVP of Product and senior licensing leadership meant the framework had to hold up in the room where real brand decisions get made, so clarity and defensibility mattered as much as visual polish. Exploring how AI could assist that synthesis — while keeping human judgment in charge of the conclusions — became one of the most interesting parts of the work.
+
+Bring new tools into the workflow
+
+Because I was the only co-op in the department, part of my value was being a fresh pair of eyes on how work got done. I helped the department think of new ways to use AI tools like Adobe Firefly, Airtable, and Copilot — not as novelties, but as practical ways to speed up content creation, organize brand information, and communicate data. Introducing a tool is easy; showing a busy team where it actually saves them time is the design problem.
+
+Make complex data glanceable
+
+Quarter-close insights and global brand penetration are dense, high-stakes numbers. In Figma, I designed data-driven visuals that translated that complexity into actionable information for Product Development and Licensing teams: clear hierarchy, honest comparisons, and nothing decorative competing with the story the data needed to tell.
+
+Impact / Takeaways
+
+Impact
+
+• Brand-focused videos viewed by over 1,000 employees — leadership-facing "Brand Buzz" storytelling that keeps a large, distributed department aligned on the brands it builds around.
+• The department's first internal mobile app, featuring 100+ licensed brands, prototyped, tested with real users, and launched with IT across TJX's 500+ designer Product Development department — giving associates seamless, on-the-go access to brand and licensing information that previously lived in SharePoint, including direct paths to each brand's DNA.
+• An AI-assisted brand perception framework, developed with the AVP of Product and senior licensing leadership, for evaluating brand value, premium positioning, and consumer perception from synthesized external research.
+• Internal brand books and trend-space content used to inspire product development, plus Figma visuals that turn global brand penetration and quarter-close data into decisions.
+• Cost-conscious licensing support — acting as a liaison between internal design and licensors on print-asset acquisition, and helping Product Development reuse artwork directly from licenses instead of buying more.
+• New AI workflows for the department, exploring practical uses for Adobe Firefly, Airtable, and Copilot in content creation and data communication.
+
+Takeaways
+
+• Design is translation. The recurring skill at TJX wasn't any single tool — it was converting licensing data, research, and business results into forms people could act on quickly and confidently.
+• Being the only co-op is a feature, not a bug. With no narrow lane to stay in, I touched branding, technology, data, and cost strategy in a single semester — and learned how a global company actually connects those pieces.
+• Proximity to leadership raises the bar. Work that senior leaders actually use has to be accurate, glanceable, and defensible. That pressure made my design decisions sharper.
+• AI works best as an assistant, not an author. In the perception framework, AI helped synthesize research at scale, but the framework's value came from human judgment about what the evidence meant.
+• My CS background is a design asset. Understanding how data is stored and how software is built made me a better partner to IT and a more realistic designer of tools, not just screens.
+
+The moments in between
+
+For all the projects, what I'll actually never forget are the moments in between: rock climbing with my supervisor, all the ice cream runs, the small trips to the caf, and all the special moments in between. Being the only co-op in a department of 500+ designers could have felt isolating; instead, people made it feel like the best seat in the building.
+
+A special thank you to my manager, Janna Rowe, my supervisor, Noah M., and my creative teammate, Emerson Riseman, for their unwavering support, encouragement of my creative endeavors, and invaluable mentorship. I'm also incredibly grateful to the Licensing and Branding team and the Product Development Shared Services team for letting me contribute across so many business functions and inspiring me to keep creating, innovating, and driving trends rather than simply following them. And a huge thank you to my fellow co-ops for making this experience so fun, grounding, and rewarding.
+
+TJX taught me to see retail from the inside: behind every rack is a web of brand decisions, and design is one of the threads holding that web together. I'll carry the lessons, relationships, and experiences from these six months with me — it's the perspective I now bring to every product problem: start with the people deciding, and make the complex feel clear.

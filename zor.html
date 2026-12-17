@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>ZOR! · jayden ngo</title>
+    <meta
+      name="description"
+      content="ZOR!: an epilepsy management app for patients and caregivers. UI/UX case study by Jayden Ngo."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700&family=Fraunces:ital,opsz,wght@1,9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/case.css" />
+  </head>
+  <body class="case">
+    <!-- fixed left rail (desktop only) -->
+    <aside class="side">
+      <a class="side-home" href="index.html" aria-label="jayden ngo, home">
+        <img
+          class="side-fruit"
+          src="assets/img/side-logo.png"
+          width="178"
+          height="144"
+          alt=""
+        />
+        <img
+          class="wordmark"
+          src="assets/img/jayden-ngo-textured.png"
+          alt="jayden ngo"
+          width="189"
+        />
+        <span class="side-tag">projects on my plate</span>
+      </a>
+
+      <div class="side-facts">
+        <section>
+          <h2>Northeastern University</h2>
+          <p>Design and Computer Science,<br />Minor in Psychology</p>
+        </section>
+        <section>
+          <h2>prev @ TJX</h2>
+          <p>Global Product Development<br />Branding and Licensing Co-Op</p>
+        </section>
+        <section>
+          <h2>Sandbox NU</h2>
+          <p>
+            UI/UX Designer<br />Head of Community<br />Prev. Brand Project Lead
+          </p>
+        </section>
+      </div>
+
+      <div class="side-links">
+        <a
+          href="https://www.linkedin.com/in/jayden-ngo/"
+          target="_blank"
+          rel="noopener"
+          >linked in</a
+        >
+        <a
+          href="https://drive.google.com/file/d/1vI9oPZfOQ_0_UCBsDWYIdFaDZt1xkHta/view?usp=sharing"
+          target="_blank"
+          rel="noopener"
+          >resume</a
+        >
+        <a class="side-mail" href="mailto:jaydenngo618@gmail.com"
+          >jaydenngo618@gmail.com</a
+        >
+      </div>
+    </aside>
+
+    <!-- fixed progress bar (desktop only) -->
+    <nav class="progress" aria-label="Case study progress">
+      <ol>
+        <li data-target="overview">
+          <a href="#overview"
+            ><span class="dot"></span><span class="label">overview</span></a
+          >
+        </li>
+        <li data-target="design-process">
+          <a href="#design-process"
+            ><span class="dot"></span
+            ><span class="label">design process</span></a
+          >
+        </li>
+        <li data-target="impact">
+          <a href="#impact"
+            ><span class="dot"></span><span class="label">impact</span></a
+          >
+        </li>
+      </ol>
+      <span class="progress-fill" aria-hidden="true"></span>
+    </nav>
+
+    <main class="article">
+      <a class="back" href="uiux.html">&larr; Back to projects</a>
+      <section id="overview" class="sec">
+        <h1 class="case-title">
+          <img src="assets/img/ux/zor/title.png" alt="ZOR!" />
+        </h1>
+        <p class="lede">
+          ZOR! is revolutionizing epilepsy management and care for patients and
+          caregivers via non-invasive, predictive technologies.
+        </p>
+        <figure class="media media--hero" data-reveal>
+          <img
+            src="assets/img/ux/zor/hero.jpg"
+            alt="Four ZOR! app screens: home, health summary, calendar and seizure count"
+          />
+        </figure>
+        <dl class="facts" data-reveal>
+          <div>
+            <dt>role</dt>
+            <dd>Head of User Experience</dd>
+          </div>
+          <div>
+            <dt>timeframe</dt>
+            <dd>Sept 2025-July 2026</dd>
+          </div>
+          <div>
+            <dt>team</dt>
+            <dd>ZOR! LLC</dd>
+          </div>
+          <div>
+            <dt>tools</dt>
+            <dd>Figma</dd>
+          </div>
+        </dl>
+        <p>
+          At my time at ZOR!, I worked on the app interface, brand design, and
+          marketing for the startup.
+        </p>
+        <p>
+          Collaborating primarily in the UI team, we came in with prior designs
+          made from
+          <strong
+            ><a>href="https://scout.camd.northeastern.edu/">Scout</a></strong
+          >, a design club at Northeastern. Over time we had new constraints and
+          thus had an entire design audit, continued user research, rebuilt our
+          design system from the ground up, and added additional features.
+        </p>
+        <p>
+          We also worked closely with students in the healthcare field, focusing
+          on integrating data science and health into the app’s core.
+        </p>
+      </section>
+
+      <section id="design-process" class="sec">
+        <h2 class="eyebrow">design process</h2>
+        <p>
+          Coming into ZOR!, I had references from previous contract designers
+          and their wireframes of certain screens on the app. I noticed a
+          disconnect between ZOR!’s previous designs and our values of health
+          insight and availability for everyone.
+        </p>
+        <figure class="media media--plain" data-reveal>
+          <img
+            src="assets/img/ux/zor/onboarding.png"
+            alt="Earlier ZOR! screens: welcome, calendar and log seizure"
+            loading="lazy"
+          />
+        </figure>
+        <h2 class="heading">competitor analysis</h2>
+        <p>
+          We found inspiration from apps such as Apple Health for data
+          visualization. Their
+          <strong>simple interface and straightforward insights</strong> were
+          key in the user experience we wanted to elicit.
+        </p>
+        <figure class="media" data-reveal>
+          <img
+            src="assets/img/ux/zor/competitors.jpg"
+            alt="Competitor analysis board: Epsy, Epipal, Track it and Nile.AI"
+            loading="lazy"
+          />
+        </figure>
+        <h2 class="heading">user data</h2>
+        <p>
+          We implemented feedback gathered from Epilepsy researchers,
+          clinicians, caregivers, the CEO and CSO of the Dravet Syndrome
+          Foundation, and real people living with Epilepsy.
+        </p>
+        <p>
+          Working with front-end, back-end, and health teams, we established
+          seizure and medical terms to develop the verbage for our app.
+        </p>
+        <p>
+          This “<strong>Data Bible</strong>” proved to be a necessity to develop
+          our app interface, and eventually to define our target audience.
+        </p>
+        <h2 class="heading">problem statement</h2>
+        <p class="quote">
+          How might we simplify our user experience while also integrating
+          health statistics, data insights, and medication management?
+        </p>
+        <h2 class="heading">designing solution</h2>
+        <figure class="media" data-reveal>
+          <img
+            src="assets/img/ux/zor/sketches.jpg"
+            alt="Hand-drawn sketches of the insights and medication visualizations"
+            loading="lazy"
+          />
+        </figure>
+        <p>
+          my team used standard practices in design system and iteration
+          methods.
+        </p>
+        <p>
+          Along with <strong>re-organizing Figma files</strong> to help
+          developers, I worked on developing the design system, and the
+          Onboarding, Home, and Data Visualization pages.
+        </p>
+        <p>
+          <strong>I initiated a user flow map on Figjam.</strong> This helped
+          challenges like simplifying the process of entering users’ medical
+          history with seizures.
+        </p>
+        <figure class="media" data-reveal>
+          <img
+            src="assets/img/ux/zor/flowmap.jpg"
+            alt="ZOR! app user flow map in FigJam"
+            loading="lazy"
+          />
+        </figure>
+        <p>
+          We printed every page design for the ZOR! app, laid out the flow on
+          whiteboards, and critiqued and observed any anomalies / design changes
+          needed.
+        </p>
+        <p>
+          This process was immensely helpful (and super fun!) to point out all
+          the small errors and any pages that needed to be removed / added.
+          Seeing a tactile version of my designs was rewarding and insightful.
+        </p>
+        <div class="media-row" data-reveal>
+          <figure class="media">
+            <video
+              controls
+              playsinline
+              muted
+              preload="none"
+              poster="assets/img/ux/zor/video-1.jpg"
+              aria-label="Taping printed ZOR! screens to the whiteboard"
+            >
+              <source src="assets/video/zor-process-1.mp4" type="video/mp4" />
+            </video>
+          </figure>
+          <figure class="media">
+            <video
+              controls
+              playsinline
+              muted
+              preload="none"
+              poster="assets/img/ux/zor/video-2.jpg"
+              aria-label="Reviewing the printed flow on the whiteboard"
+            >
+              <source src="assets/video/zor-process-2.mp4" type="video/mp4" />
+            </video>
+          </figure>
+        </div>
+        <figure class="media media--plain" data-reveal>
+          <img
+            src="assets/img/ux/zor/whiteboards.jpg"
+            alt="Whiteboard annotations and printed ZOR! screens"
+            loading="lazy"
+          />
+        </figure>
+        <h2 class="heading">final product - samples</h2>
+        <p>download ZOR! on the Apple app store!</p>
+        <figure class="media" data-reveal>
+          <img
+            src="assets/img/ux/zor/final.jpg"
+            alt="Final ZOR! screens: home screen, health insights, calendar tracker and seizure log"
+            loading="lazy"
+          />
+        </figure>
+      </section>
+
+      <section id="impact" class="sec">
+        <h2 class="eyebrow">impact</h2>
+        <p>
+          Over the past semesters, ZOR! defined my love for user experience and
+          interaction design.
+          <strong
+            >I found I work most passionately in a fast-paced
+            environment,</strong
+          >
+          learning from other designers and those not in my field of expertise.
+        </p>
+        <p>
+          Building a product <strong>from the ground up</strong> was exciting; I
+          found myself motivated by how much impact I was making to the final
+          prototype and through the incredible people I’ve met through this
+          journey.
+        </p>
+        <div class="card" data-reveal>
+          <h3>launch!</h3>
+          <p class="big">
+            as of December 2026, ZOR! is officially on the Apple app store!
+          </p>
+        </div>
+        <figure class="media media--plain" data-reveal>
+          <img
+            src="assets/img/ux/zor/team.jpg"
+            alt="The ZOR! team at the workshop, a late-night session and a showcase table"
+            loading="lazy"
+          />
+        </figure>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <a
+        href="https://www.linkedin.com/in/jayden-ngo/"
+        target="_blank"
+        rel="noopener"
+        >linked in</a
+      >
+      <a
+        href="https://drive.google.com/file/d/1vI9oPZfOQ_0_UCBsDWYIdFaDZt1xkHta/view?usp=sharing"
+        target="_blank"
+        rel="noopener"
+        >resume</a
+      >
+      <a href="mailto:jaydenngo618@gmail.com">jaydenngo618@gmail.com</a>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="js/motion.js"></script>
+    <script src="js/case.js"></script>
+  </body>
+</html>

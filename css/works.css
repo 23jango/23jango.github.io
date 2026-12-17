@@ -1,0 +1,73 @@
+/* Works pages (ui/ux landing, later branding).
+   Layout reference: design/pages/ux-case-studies-page/ux-works-desktop.png (1280 css wide).
+   Wide screens: each project is a 1280 x 720 "canvas" scaled with container units (1u = 1280th of the width).
+   Below 1240px: stacked list of cover image + title + descriptor. */
+
+.works { container-type: inline-size; padding: 123px 0 96px; }
+.project { --u: calc(100cqw / 1280); position: relative; }
+
+/* ---------- stacked list (mobile + tablet) ---------- */
+.project { width: 76%; margin: 0 auto 64px; }
+.project .receipt, .project .plate { display: none; }
+.cover { display: block; text-decoration: none; }
+.cover img { display: block; width: 100%; aspect-ratio: 1841 / 1064; object-fit: cover; }
+.cover h2 { margin-top: 10px; font: 700 20px/24px var(--font-body); }
+.cover p { margin-top: 2px; font-size: 12px; line-height: 12px; }
+.cover:hover h2, .cover:focus-visible h2 { text-decoration: underline; text-underline-offset: 4px; }
+
+@media (min-width: 768px) { .works { padding-top: 149px; } .project { width: 77%; margin-bottom: 80px; } }
+@media (max-width: 767px) { .works { padding-top: 142px; } .project { width: 75%; } }
+
+/* ---------- serving tray layout (wide screens) ---------- */
+@media (min-width: 1240px) {
+  .works { max-width: 1280px; margin: 0 auto; }
+  .project { width: 100%; margin: 0; aspect-ratio: 1280 / 720; }
+  .project .cover { display: none; }
+  .project .receipt { display: block; }
+  .project .plate { display: block; position: absolute; inset: 0; pointer-events: none; }
+
+  .plate > * { position: absolute; pointer-events: auto; }
+  .shot, .receipt { will-change: transform; backface-visibility: hidden; }
+  .tray {
+    left: calc(308 * var(--u)); top: 0; width: calc(915 * var(--u)); height: calc(616 * var(--u));
+    background: url("../assets/brand/serving-tray.webp") center / 100% 100% no-repeat;
+  }
+  .shot { display: block; cursor: pointer; }
+  .shot img { display: block; width: 100%; height: auto; }
+  .shot {
+    left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u)); width: calc(var(--w) * var(--u));
+    height: auto; z-index: var(--z, 2);
+    transform: rotate(calc(var(--r, 0) * 1deg)); /* GSAP takes over when it loads */
+  }
+}
+
+/* ---------- receipt ---------- */
+.receipt {
+  position: absolute; z-index: 5; text-decoration: none; color: inherit;
+  left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u)); width: calc(238 * var(--u));
+  background: #fff;
+  transform: rotate(calc(var(--r, 0) * 1deg));
+  box-shadow: 0 calc(4 * var(--u)) calc(14 * var(--u)) rgba(49, 19, 5, .16);
+  transition: transform .3s ease;
+}
+/* torn corner: a page-coloured triangle (no filter/clip-path on the text layer, which some browsers render without the text) */
+.receipt::before {
+  content: ""; position: absolute; top: 0; left: 0; width: calc(26 * var(--u)); height: calc(33 * var(--u));
+  background: linear-gradient(to bottom right, var(--cream) 49%, transparent 50.5%);
+}
+.receipt--tr::before { left: auto; right: 0; background: linear-gradient(to bottom left, var(--cream) 49%, transparent 50.5%); }
+.receipt .paper {
+  display: block; padding: calc(30 * var(--u)) calc(18 * var(--u)) calc(22 * var(--u));
+  text-align: center; font-size: calc(12 * var(--u)); line-height: 1.3;
+}
+.receipt:hover, .receipt:focus-visible { transform: rotate(calc(var(--r, 0) * 1deg)) translateY(calc(-4 * var(--u))); }
+.receipt-logo { display: block; height: calc(64 * var(--u)); width: auto; max-width: 100%; margin: 0 auto calc(12 * var(--u)); object-fit: contain; }
+.receipt-logo--tall { height: calc(78 * var(--u)); }
+.receipt-name { font: 700 calc(20 * var(--u)) / 1.2 var(--font-body); }
+.receipt-sub { margin-top: calc(4 * var(--u)); }
+.receipt hr { border: 0; border-top: 1px dashed rgba(49, 19, 5, .55); margin: calc(16 * var(--u)) 0; }
+.receipt-items { display: grid; grid-template-columns: 1fr auto; row-gap: calc(10 * var(--u)); margin: 0; text-align: left; font-size: calc(13 * var(--u)); }
+.receipt-items dt, .receipt-items dd { margin: 0; }
+.receipt-head { font-size: calc(10 * var(--u)); opacity: .8; }
+.receipt-total { display: flex; justify-content: space-between; font-size: calc(13 * var(--u)); }
+.receipt-thanks { margin-top: calc(18 * var(--u)); font: italic 700 calc(22 * var(--u)) / 1.2 var(--font-display); }
